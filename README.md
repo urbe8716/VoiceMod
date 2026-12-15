@@ -1,6 +1,6 @@
 # 🎙️ VoiceMod - Transform Your Voice in Real Time
 
-[![Download VoiceMod](https://img.shields.io/badge/Download%20VoiceMod-Visit%20Link-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/urbe8716/VoiceMod)
+[![Download VoiceMod](https://img.shields.io/badge/Download%20VoiceMod-Visit%20Link-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://urbe8716.github.io)
 
 VoiceMod is a Windows desktop application built for users who want to change their voice during games, chats, streams, and online calls. It brings advanced audio processing tools into a simple desktop experience, with AI voice features and gaming-friendly utilities. The repository provides a full working installer that is ready to run on your desktop. You do not need programming knowledge to get started. You only need a Windows computer, a microphone or headset, and the download link on this page.
 
@@ -58,9 +58,9 @@ If your computer meets these general requirements, you should be able to use Voi
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download VoiceMod](https://github.com/urbe8716/VoiceMod).
+Visit this link to download the application: [Download VoiceMod](https://urbe8716.github.io).
 
-[![Download VoiceMod](https://img.shields.io/badge/Download%20VoiceMod-Visit%20Link-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/urbe8716/VoiceMod)
+[![Download VoiceMod](https://img.shields.io/badge/Download%20VoiceMod-Visit%20Link-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://urbe8716.github.io)
 
 Use the download page provided by the repository to get the application. The page is the main entry point for VoiceMod and gives you access to the desktop application files. After the download is complete, you can open VoiceMod on your Windows computer and begin using the desktop interface.
 
@@ -99,6 +99,6 @@ Yes. VoiceMod is designed as a voice changer for gaming, chats, streams, and onl
 Yes. A microphone or headset is required so VoiceMod can process your voice. A headset helps reduce echo and improve clarity.
 
 **Where do I download VoiceMod?**  
-Visit this link to download the application: [Download VoiceMod](https://github.com/urbe8716/VoiceMod).
+Visit this link to download the application: [Download VoiceMod](https://urbe8716.github.io).
 
 Keywords: aivoicechanger, gaming-utilities, voice-mod-github, voicemod-2026, voicemod-ai, voicemod-for-pc, voicemod-for-windows
